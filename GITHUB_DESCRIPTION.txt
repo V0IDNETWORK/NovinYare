@@ -1,0 +1,16 @@
+GITHUB REPOSITORY DESCRIPTION
+
+English:
+Novinyare is an educational platform project for connected school management, student learning, academic tracking, and family communication.
+
+فارسی:
+نوین‌یار؛ پلتفرمی آموزشی برای یکپارچه‌سازی مدیریت مدرسه، یادگیری دانش‌آموزان، پایش عملکرد تحصیلی و ارتباط با خانواده‌ها.
+
+Suggested GitHub website:
+https://novinyare.ir
+
+Instagram:
+https://instagram.com/novinyar
+
+Contact:
+ilianothingg@gmail.com
